@@ -17,6 +17,8 @@ el comando:
 
    pip install py-bcu
 
+Requiere Python 3.10 o superior. El desarrollo se probó en Python 3.14.
+
 Uso en tu proyecto
 ------------------
 
